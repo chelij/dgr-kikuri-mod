@@ -12,7 +12,8 @@ No original game files are redistributed.
   - `PUKEY_GODDESS_SHOT_TRICK-Windows_1_P.pak`
   - `PUKEY_GODDESS_SHOT_TRICK-Windows_1_P.ucas`
   - `PUKEY_GODDESS_SHOT_TRICK-Windows_1_P.utoc`
-  - Contains 56 replacement character videos and 220 cooked assets (bar sprites, scoreboard expressions, character textures, dialogue illustrations, and ending thumbnails). Trick panels remain unchanged.
+  - Contains 56 replacement character videos and 221 cooked assets (bar sprites, scoreboard expressions, character textures, aligned lip-sync mouth overlays, dialogue illustrations, and ending thumbnails).
+  - **Unchanged parts:** The opening intro video, battle trick panels, battle cards, rule/coin HUD icons, and a few minor event stills remain original.
 - **UE4SS Lua mods** (in [`mods/`](mods/)):
   - `KikuriSelection`: lowers the character plane by 14 units during shot selection and restores it for the toast.
   - `KikuriDialogue`: enlarges/lifts bar dialogue portraits (`1.29x`, `+9.4 Z`) and hides the duplicate background bar sprite during bar dialogue.
