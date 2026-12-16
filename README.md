@@ -18,17 +18,21 @@ The installer automatically finds your Steam game folder and sets everything up 
 ---
 
 ### Linux / Steam Deck
-1. Download and extract this repository (or clone it), open a terminal in that folder, and run:
+*(On Steam Deck, switch to **Desktop Mode** first: press the **STEAM** button → **Power** → **Switch to Desktop**.)*
+
+1. Click the green **Code** button at the top of this page, then click **Download ZIP**.
+2. Right-click the downloaded ZIP file and extract it.
+3. Open the extracted folder, right-click any empty space inside it, and click **Open Terminal Here** (or **Open in Terminal**).
+4. Paste this line and press **Enter**:
    ```bash
-   chmod +x install.sh uninstall.sh
-   ./install.sh
+   bash install.sh
    ```
-2. In Steam, right-click **Drunken Goddess Reflux** → **Properties** → **General** → **Launch Options**, and paste:
+5. Open **Steam**, right-click **Drunken Goddess Reflux** → **Properties** → **General** → **Launch Options**, and paste:
    ```
    WINEDLLOVERRIDES="dwmapi=n,b" %command%
    ```
 
-**To uninstall:** run `./uninstall.sh` in the same folder.
+**To uninstall (go back to the original game):** open a terminal in the same folder, paste `bash uninstall.sh`, and press **Enter**.
 
 ## What Is Changed
 
